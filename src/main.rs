@@ -3,8 +3,8 @@ use clap::builder::{PathBufValueParser, TypedValueParser};
 use clap_verbosity_flag::{InfoLevel, Verbosity};
 use log::info;
 use rbook::Epub;
-use std::path::PathBuf;
 use std::collections::HashMap;
+use std::path::{Path, PathBuf};
 
 #[derive(Parser, Debug)]
 #[command(version, about, long_about = None)]
@@ -14,6 +14,13 @@ struct Cli {
 
     #[arg(long, value_parser = PathBufValueParser::new().try_map(validate_folder))]
     output_dir: Option<PathBuf>,
+
+    #[arg(long, default_value = "models")]
+    llm_dir: PathBuf,
+
+    #[arg(long, default_value = "ffmpeg", value_parser = PathBufValueParser::new().try_map(validate_ffmpeg))]
+    ffmpeg: PathBuf,
+
     #[command(flatten)]
     verbosity: Verbosity<InfoLevel>,
 }
@@ -33,6 +40,13 @@ fn validate_folder(path: PathBuf) -> Result<PathBuf, String> {
 fn validate_file(path: PathBuf) -> Result<PathBuf, String> {
     if !path.is_file() {
         return Err(format!("not an existing file: {}", path.display()));
+    }
+    Ok(path)
+}
+
+fn validate_ffmpeg(path: PathBuf) -> Result<PathBuf, String> {
+    if path.components().count() > 1 && !path.is_file() {
+        return Err(format!("ffmpeg binary not found: {}", path.display()));
     }
     Ok(path)
 }
@@ -68,8 +82,10 @@ fn extract_chapters_spine(epub: &Epub) -> Result<Vec<Chapter>, Box<dyn std::erro
 }
 
 fn process_epub(
-    epub_path: &PathBuf,
+    epub_path: &Path,
     _output_dir: Option<&PathBuf>,
+    _llm_dir: &Path,
+    _ffmpeg: &Path,
 ) -> Result<(), Box<dyn std::error::Error>> {
     let epub = Epub::open(epub_path)?;
     let chapters = extract_chapters_spine(&epub)?;
@@ -85,5 +101,7 @@ fn main() {
         .filter_level(cli.verbosity.into())
         .init();
     info!("epub: {}", cli.epub.display());
-    process_epub(&cli.epub, cli.output_dir.as_ref()).unwrap();
+    info!("llm_dir: {}", cli.llm_dir.display());
+    info!("ffmpeg: {}", cli.ffmpeg.display());
+    process_epub(&cli.epub, cli.output_dir.as_ref(), &cli.llm_dir, &cli.ffmpeg).unwrap();
 }
