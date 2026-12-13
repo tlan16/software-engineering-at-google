@@ -9,7 +9,9 @@ clap-verbosity-flag = "3.0.4"
 env_logger = "0.11.13"
 log = "0.4.35"
 rbook = "0.7.13"
-scraper = "0.23"
-hound = "3.5"
+scraper = "0.23.1"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "sync"] }
 qwen3-tts = { git = "https://github.com/HeiSir2014/qwen3-tts-candle", branch = "master", default-features = false, features = ["metal"] }
-hf-hub = { version = "0.4", default-features = false, features = ["ureq"] }
+hf-hub = { version = "0.4.3", default-features = false, features = ["ureq"] }
