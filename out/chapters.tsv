@@ -1,0 +1,28 @@
+01	Foreword	01_foreword.txt
+02	Preface	02_preface.txt
+03	What Is Software Engineering?	03_what_is_software_engineering.txt
+04	How to Work Well on Teams	04_how_to_work_well_on_teams.txt
+05	Knowledge Sharing	05_knowledge_sharing.txt
+06	Engineering for Equity	06_engineering_for_equity.txt
+07	How to Lead a Team	07_how_to_lead_a_team.txt
+08	Leading at Scale	08_leading_at_scale.txt
+09	Measuring Engineering Productivity	09_measuring_engineering_productivity.txt
+10	Style Guides and Rules	10_style_guides_and_rules.txt
+11	Code Review	11_code_review.txt
+12	Documentation	12_documentation.txt
+13	Testing Overview	13_testing_overview.txt
+14	Unit Testing	14_unit_testing.txt
+15	Test Doubles	15_test_doubles.txt
+16	Larger Testing	16_larger_testing.txt
+17	Deprecation	17_deprecation.txt
+18	Version Control and Branch Management	18_version_control_and_branch_management.txt
+19	Code Search	19_code_search.txt
+20	Build Systems and Build Philosophy	20_build_systems_and_build_philosophy.txt
+21	Critique: Google’s Code Review Tool	21_critique_google_s_code_review_tool.txt
+22	Static Analysis	22_static_analysis.txt
+23	Dependency Management	23_dependency_management.txt
+24	Large-Scale Changes	24_large_scale_changes.txt
+25	Continuous Integration	25_continuous_integration.txt
+26	Continuous Delivery	26_continuous_delivery.txt
+27	Compute as a Service	27_compute_as_a_service.txt
+28	Afterword	28_afterword.txt
