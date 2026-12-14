@@ -2,9 +2,9 @@ A cli app that convert epub to audiobook (mka format, opus condec, with timed su
 
 It covers this book: Software Engineering at Google, but should work generically for any epub.
 
-Resulting Audiobook: [out/book](/out/book)
+Resulting Audiobook: [out/book/](/out/book/)
 
-Source code: [src](/src)
+Source code: [src/](/src/)
 
 Example usage: [main.sh](/main.sh)
 
