@@ -1,0 +1,203 @@
+{
+  "title": "Software Engineering at Google: Lessons Learned From Programming Over Time",
+  "author": "Titus Winters",
+  "cover": "cover.jpg",
+  "chapters": [
+    {
+      "index": 1,
+      "title": "Foreword",
+      "file": "01_foreword.mka",
+      "duration_ms": 181680,
+      "bytes": 586367
+    },
+    {
+      "index": 2,
+      "title": "Preface",
+      "file": "02_preface.mka",
+      "duration_ms": 834060,
+      "bytes": 2658689
+    },
+    {
+      "index": 3,
+      "title": "What Is Software Engineering?",
+      "file": "03_what_is_software_engineering.mka",
+      "duration_ms": 3182260,
+      "bytes": 10226280
+    },
+    {
+      "index": 4,
+      "title": "How to Work Well on Teams",
+      "file": "04_how_to_work_well_on_teams.mka",
+      "duration_ms": 2140340,
+      "bytes": 6841256
+    },
+    {
+      "index": 5,
+      "title": "Knowledge Sharing",
+      "file": "05_knowledge_sharing.mka",
+      "duration_ms": 3161080,
+      "bytes": 10152678
+    },
+    {
+      "index": 6,
+      "title": "Engineering for Equity",
+      "file": "06_engineering_for_equity.mka",
+      "duration_ms": 1535240,
+      "bytes": 4942795
+    },
+    {
+      "index": 7,
+      "title": "How to Lead a Team",
+      "file": "07_how_to_lead_a_team.mka",
+      "duration_ms": 3536640,
+      "bytes": 11377966
+    },
+    {
+      "index": 8,
+      "title": "Leading at Scale",
+      "file": "08_leading_at_scale.mka",
+      "duration_ms": 2008100,
+      "bytes": 6432893
+    },
+    {
+      "index": 9,
+      "title": "Measuring Engineering Productivity",
+      "file": "09_measuring_engineering_productivity.mka",
+      "duration_ms": 1710260,
+      "bytes": 5483581
+    },
+    {
+      "index": 10,
+      "title": "Style Guides and Rules",
+      "file": "10_style_guides_and_rules.mka",
+      "duration_ms": 2734220,
+      "bytes": 8793281
+    },
+    {
+      "index": 11,
+      "title": "Code Review",
+      "file": "11_code_review.mka",
+      "duration_ms": 2515160,
+      "bytes": 8093648
+    },
+    {
+      "index": 12,
+      "title": "Documentation",
+      "file": "12_documentation.mka",
+      "duration_ms": 2659160,
+      "bytes": 8533539
+    },
+    {
+      "index": 13,
+      "title": "Testing Overview",
+      "file": "13_testing_overview.mka",
+      "duration_ms": 3123680,
+      "bytes": 10025901
+    },
+    {
+      "index": 14,
+      "title": "Unit Testing",
+      "file": "14_unit_testing.mka",
+      "duration_ms": 2627360,
+      "bytes": 8420342
+    },
+    {
+      "index": 15,
+      "title": "Test Doubles",
+      "file": "15_test_doubles.mka",
+      "duration_ms": 2591640,
+      "bytes": 8314586
+    },
+    {
+      "index": 16,
+      "title": "Larger Testing",
+      "file": "16_larger_testing.mka",
+      "duration_ms": 3753200,
+      "bytes": 12027143
+    },
+    {
+      "index": 17,
+      "title": "Deprecation",
+      "file": "17_deprecation.mka",
+      "duration_ms": 1810260,
+      "bytes": 5835221
+    },
+    {
+      "index": 18,
+      "title": "Version Control and Branch Management",
+      "file": "18_version_control_and_branch_management.mka",
+      "duration_ms": 3531640,
+      "bytes": 11391581
+    },
+    {
+      "index": 19,
+      "title": "Code Search",
+      "file": "19_code_search.mka",
+      "duration_ms": 2659400,
+      "bytes": 8551080
+    },
+    {
+      "index": 20,
+      "title": "Build Systems and Build Philosophy",
+      "file": "20_build_systems_and_build_philosophy.mka",
+      "duration_ms": 4005920,
+      "bytes": 12895062
+    },
+    {
+      "index": 21,
+      "title": "Critique: Google’s Code Review Tool",
+      "file": "21_critique_google_s_code_review_tool.mka",
+      "duration_ms": 1837200,
+      "bytes": 5900920
+    },
+    {
+      "index": 22,
+      "title": "Static Analysis",
+      "file": "22_static_analysis.mka",
+      "duration_ms": 1673840,
+      "bytes": 5386753
+    },
+    {
+      "index": 23,
+      "title": "Dependency Management",
+      "file": "23_dependency_management.mka",
+      "duration_ms": 4302620,
+      "bytes": 13868072
+    },
+    {
+      "index": 24,
+      "title": "Large-Scale Changes",
+      "file": "24_large_scale_changes.mka",
+      "duration_ms": 2160480,
+      "bytes": 6957280
+    },
+    {
+      "index": 25,
+      "title": "Continuous Integration",
+      "file": "25_continuous_integration.mka",
+      "duration_ms": 2525620,
+      "bytes": 8112659
+    },
+    {
+      "index": 26,
+      "title": "Continuous Delivery",
+      "file": "26_continuous_delivery.mka",
+      "duration_ms": 1552080,
+      "bytes": 5001904
+    },
+    {
+      "index": 27,
+      "title": "Compute as a Service",
+      "file": "27_compute_as_a_service.mka",
+      "duration_ms": 4279860,
+      "bytes": 13787533
+    },
+    {
+      "index": 28,
+      "title": "Afterword",
+      "file": "28_afterword.mka",
+      "duration_ms": 183420,
+      "bytes": 591901
+    }
+  ]
+}
